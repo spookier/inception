@@ -1,5 +1,5 @@
-WP_DATA = /home/data/wordpress 
-DB_DATA = /home/data/mariadb #define the path to the mariadb data
+WP_DATA = /home/spookier/data/wordpress 
+DB_DATA = /home/spookier/data/mariadb #define the path to the mariadb data
 
 
 # default target
